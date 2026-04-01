@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社团招新智能匹配平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 找到最适合你的社团</h1>
+        <p class="subtitle">回答几个简单问题，我们为你推荐最匹配的社团</p>
+
+        <form id="questionnaire">
+            <div class="question">
+                <label>1. 你最感兴趣的领域是？</label>
+                <select name="interest" required>
+                    <option value="">请选择</option>
+                    <option value="sports">体育运动</option>
+                    <option value="art">文艺表演</option>
+                    <option value="tech">科技创新</option>
+                    <option value="public">公益志愿</option>
+                    <option value="academic">学术研究</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>2. 你希望投入的时间？</label>
+                <select name="time" required>
+                    <option value="">请选择</option>
+                    <option value="light">轻度参与（每周1-2小时）</option>
+                    <option value="medium">中度参与（每周3-5小时）</option>
+                    <option value="heavy">深度参与（每周5小时以上）</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>3. 你更喜欢什么样的活动方式？</label>
+                <select name="style" required>
+                    <option value="">请选择</option>
+                    <option value="team">团队协作</option>
+                    <option value="solo">独立创作</option>
+                    <option value="social">社交互动</option>
+                    <option value="compete">竞技比赛</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>4. 你有什么特长或技能？</label>
+                <select name="skill" required>
+                    <option value="">请选择</option>
+                    <option value="design">设计/摄影</option>
+                    <option value="code">编程/技术</option>
+                    <option value="write">写作/策划</option>
+                    <option value="perform">表演/主持</option>
+                    <option value="organize">组织/管理</option>
+                    <option value="none">暂无特长</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label>5. 你希望通过社团获得什么？</label>
+                <select name="goal" required>
+                    <option value="">请选择</option>
+                    <option value="friends">结交朋友</option>
+                    <option value="skills">提升技能</option>
+                    <option value="experience">丰富经历</option>
+                    <option value="relax">放松娱乐</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary">查看推荐社团</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

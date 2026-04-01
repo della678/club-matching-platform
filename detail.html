@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社团详情 - 社团匹配平台</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="club-detail"></div>
+
+        <div class="form-section">
+            <h2>📝 报名申请</h2>
+            <form id="application-form">
+                <input type="text" name="name" placeholder="姓名" required>
+                <input type="text" name="student-id" placeholder="学号" required>
+                <input type="tel" name="phone" placeholder="联系电话" required>
+                <textarea name="intro" placeholder="简单介绍一下自己（选填）" rows="4"></textarea>
+                <button type="submit" class="btn-primary">提交申请</button>
+            </form>
+        </div>
+
+        <button onclick="history.back()" class="btn-secondary">返回推荐列表</button>
+    </div>
+
+    <script src="clubs-data.js"></script>
+    <script src="detail.js"></script>
+</body>
+</html>
